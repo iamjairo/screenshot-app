@@ -26,10 +26,10 @@
   "homepage": "https://github.com/iamjairo/screenshot-app#readme",
   "dependencies": {
     "@elestio/cloudgate": "^1.0.125",
-    "puppeteer": "^24.0.0"
+    "puppeteer": "^24.43.0"
   },
   "devDependencies": {
-    "electron": "^41.3.0",
+    "electron": "^42.0.1",
     "electron-builder": "^26.8.1"
   },
   "overrides": {
